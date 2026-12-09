@@ -8,7 +8,7 @@ edition = "2024"
 keywords = ["browser", "plugin", "tauri", "webview"]
 license = "MIT"
 repository = "https://github.com/ferreira-tb/tauri-plugin-prevent-default"
-rust-version = "1.90"
+rust-version = "1.98"
 description = "Disable default browser shortcuts"
 
 [package.metadata.docs.rs]
