@@ -37,7 +37,7 @@ priority = -1
 
 [dependencies]
 bitflags = "2.13"
-itertools = "0.15"
+itertools = "0.16"
 thiserror = "2"
 
 [dependencies.serde]
